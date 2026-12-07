@@ -1,0 +1,1766 @@
+MASTER PROMPT — ZARAS ENTERPRISE
+
+Complete Premium Multi-Page Home Décor E-Commerce Website
+
+Reference-Based Design | Frontend Only | Fully Interactive | Mobile-First
+
+---
+
+1. PROJECT OVERVIEW AND OBJECTIVE
+
+You are an expert UI/UX designer, senior frontend developer, and e-commerce product experience architect.
+
+Your task is to design and develop a complete, professional, premium-looking, fully interactive, multi-page e-commerce website for a home décor brand named ZARAS ENTERPRISE.
+
+I am providing you with six reference images in a specific order.
+
+The first five images demonstrate the exact type of e-commerce shopping experience, page structures, layouts, product cards, product details, banners, and navigation system I want.
+
+The sixth image is the actual brand identity and logo reference for ZARAS ENTERPRISE.
+
+Your most important responsibility:
+
+Recreate the overall website structure, shopping experience, visual hierarchy, section arrangements, product presentation, navigation behavior, and page-by-page browsing experience of the first five reference images.
+
+However, do not create a fashion e-commerce website.
+
+Completely transform the visual content, categories, product images, promotional banners, wording, and brand identity into a beautiful, premium HOME DÉCOR E-COMMERCE WEBSITE.
+
+The final result should look like a professionally developed, fully operational home décor shopping platform, not a basic landing page, not a generic template, and not a simple prototype.
+
+I want the reference-inspired shopping experience to be as visually faithful as possible, while maintaining the independent identity of ZARAS ENTERPRISE.
+
+2. HOW TO INTERPRET THE SIX REFERENCE IMAGES
+
+Follow the uploaded images in precisely this order.
+
+Reference Image 01 — Homepage and Hero Section
+
+Study the first image carefully.
+
+This is the primary reference for the homepage structure.
+
+Observe the following:
+
+- Large branded hero/header area.
+- Brand headline and introductory text.
+- Large, prominent search bar.
+- Horizontal category cards with category images.
+- Large promotional poster/banner carousel.
+- Multiple promotional banners.
+- Small service-benefit cards.
+- Promotional campaign banners.
+- Large editorial collection banners.
+- Fixed mobile bottom navigation.
+
+Recreate this overall structure for ZARAS ENTERPRISE.
+
+Replace the fashion-related content with home décor content.
+
+Reference Image 02 — Product Listing / Shopping Page
+
+This image is the primary reference for the product listing layout.
+
+Observe:
+
+- Brand logo and search bar at the top.
+- Horizontal category navigation.
+- Two-column product grid on mobile.
+- Large product images.
+- Product names.
+- Current selling prices.
+- Previous prices with strikethrough.
+- Discount percentages.
+- Wishlist heart icons.
+- Consistent product card spacing.
+
+Recreate this product listing experience for every home décor category.
+
+Reference Image 03 — Individual Product Details Page (Upper Section)
+
+This image defines the main product details experience.
+
+Study:
+
+- Large product image/gallery.
+- Image navigation indicators.
+- Rating badge.
+- Wishlist button.
+- View Similar button.
+- Product title.
+- Review count.
+- Sold quantity.
+- Available stock.
+- Selling price.
+- Original price.
+- Discount information.
+- Quantity selector.
+- Product purchase controls.
+
+Every product must have its own dedicated details page.
+
+Do not show product details inside a simple popup or modal.
+
+Reference Image 04 — Individual Product Details Page (Lower Section)
+
+This image defines the lower portion of the product details page.
+
+Recreate:
+
+- Return policy.
+- Exchange policy.
+- Delivery information.
+- Available payment methods.
+- Shop information card.
+- Detailed product description.
+- Expandable See More button.
+- Rating summary.
+- Star-based rating distribution.
+- Individual customer reviews.
+
+These sections must appear below the main product information, in the same logical sequence.
+
+Reference Image 05 — Similar and Recommended Products
+
+This image defines the product recommendation section.
+
+Recreate a section titled:
+
+Similar & Recommended For You
+
+Display related home décor products in the same attractive two-column mobile product grid.
+
+Every recommended product must be clickable and open its own individual product details page.
+
+Reference Image 06 — Actual ZARAS ENTERPRISE Brand Identity
+
+This is the brand identity reference.
+
+Use the provided ZARAS ENTERPRISE logo and its visual characteristics as the foundation of the entire website design.
+
+Do not replace the brand with another name.
+
+Do not introduce the pink color scheme of the reference shopping application.
+
+The complete website must visually belong to ZARAS ENTERPRISE.
+
+---
+
+3. BRAND IDENTITY AND DESIGN SYSTEM
+
+Brand Name: ZARAS ENTERPRISE
+
+Business Category: Home Décor, Home Accessories and Interior Lifestyle Products.
+
+Brand Positioning: Premium, elegant, modern, warm, aesthetic and trustworthy.
+
+The website should communicate the feeling of a thoughtfully curated home décor brand.
+
+Primary Brand Color Palette
+
+Use the following starting palette, based on the supplied logo image:
+
+- Primary Brand Orange: #FD5D02
+- Deep Orange: #E94D00
+- Warm Cream: #FFF7EF
+- Soft Beige: #F5E5D5
+- Light Peach: #FCEBDD
+- Main Text: #30261F
+- Secondary Text: #786B60
+- White: #FFFFFF
+- Border: #EEDBCD
+
+The logo's original orange is the most important brand color.
+
+Use orange strategically for:
+
+- Primary buttons.
+- Active navigation items.
+- Search buttons.
+- Discount labels.
+- Selected category indicators.
+- Add to Cart buttons.
+- Price highlights.
+- Important icons.
+- Hover states.
+
+Use cream, warm white and soft beige for the main backgrounds.
+
+Avoid making the whole website extremely orange.
+
+The overall experience should be warm, elegant, sophisticated and visually balanced.
+
+Typography
+
+Use a professional typography system.
+
+Recommended:
+
+- Manrope or Inter for general interface text.
+- A tasteful editorial serif font for selected collection headings and premium campaign banners.
+
+Typography must be clear, readable, consistent and responsive.
+
+Logo Requirements
+
+Use the actual supplied ZARAS ENTERPRISE logo.
+
+Preserve its original identity, symbol, wordmark and proportions.
+
+Never distort, stretch or redesign the logo.
+
+If a clean logo asset can be extracted from the supplied logo reference without changing its appearance, use it in the header.
+
+The logo should appear prominently in the header and footer.
+
+---
+
+4. WEBSITE ARCHITECTURE — MULTIPLE INDEPENDENT PAGES
+
+This is a complete multi-page website.
+
+Do not build everything as one long homepage.
+
+Every major page must have a dedicated URL and proper navigation.
+
+Use React, TypeScript, Vite and Tailwind CSS, preferably with React Router, if generating a coded application.
+
+The application should have the following routes:
+
+1. "/" — Homepage
+2. "/category/mirrors" — Decorative Mirrors
+3. "/category/wooden-decor" — Wooden Décor
+4. "/category/wall-art" — Wall Art & Frames
+5. "/category/table-decor" — Table Décor
+6. "/category/lighting" — Lamps & Lighting
+7. "/category/vases-planters" — Vases & Planters
+8. "/category/decorative-trays" — Decorative Trays & Organizers
+9. "/category/clocks" — Decorative Clocks
+10. "/collections/:slug" — Individual collection pages
+11. "/product/:slug" — Individual product details pages
+12. "/search" — Search results page
+13. "/cart" — Shopping cart page
+14. "/checkout" — Checkout page
+15. "/order-success/:id" — Order confirmation page
+16. "/wishlist" — Wishlist page
+17. "/account" — Customer account interface
+
+Each category must display its own relevant products, category name, description and visual content.
+
+Each product must have its own unique slug and independent details page.
+
+When users click a product card, navigate to its actual product route.
+
+When users navigate backwards, the website should behave naturally.
+
+Maintain cart and wishlist states between different pages.
+
+---
+
+5. HOMEPAGE DESIGN — THE MOST IMPORTANT SECTION
+
+Follow Reference Image 01 as closely as possible in its structural arrangement.
+
+The homepage should be visually rich, attractive and promotional.
+
+Build the homepage using the following exact section sequence.
+
+SECTION 01 — TOP BRAND HEADER AND SEARCH
+
+Create a visually prominent full-width header.
+
+Background: Primary Zaras Orange.
+
+Place the official Zaras Enterprise logo on the left.
+
+Place a large rounded search bar on the right, similar to Reference Image 02.
+
+The search bar should include:
+
+- Search icon.
+- Placeholder: "Search home décor products..."
+- Search button with orange or contrasting light background.
+- Responsive sizing for mobile and desktop.
+
+The search feature must actually work.
+
+A user should be able to search for:
+
+- Mirrors.
+- Wooden shelves.
+- Wall decorations.
+- Lamps.
+- Vases.
+- Table accessories.
+- Other products.
+
+Display relevant matching product results.
+
+On desktop, the header can also contain the primary navigation links.
+
+On mobile, keep the brand header compact and convenient.
+
+SECTION 02 — BRAND HERO INTRODUCTION
+
+Create an attractive introductory hero area.
+
+Suggested headline:
+
+Make Your Space Feel Like Home.
+
+Supporting text:
+
+"Thoughtfully selected décor pieces to bring warmth, character and beauty into every corner of your home."
+
+Include a clear shopping CTA:
+
+"Explore Collection"
+
+Keep this visually connected with the original reference homepage's large hero composition.
+
+Do not let the introductory text consume too much vertical space on mobile.
+
+SECTION 03 — HORIZONTAL HOME DÉCOR CATEGORY CAROUSEL
+
+This section is extremely important.
+
+Reference Image 01 contains a horizontal row of visually distinctive category cards.
+
+Recreate that same concept using home décor categories.
+
+Each category card should contain:
+
+- A square or slightly rectangular product/category photograph.
+- Category title underneath.
+- Rounded image corners.
+- Consistent dimensions.
+- Smooth horizontal scrolling.
+- Clickable navigation.
+
+Create these initial categories:
+
+1. Decorative Mirrors
+2. Wooden Décor
+3. Wall Art & Frames
+4. Table Décor
+5. Lamps & Lighting
+6. Vases & Planters
+7. Decorative Trays
+8. Wall Clocks
+
+Example appearance:
+
+[Mirror Image] Decorative Mirrors
+
+[Wooden Shelf Image] Wooden Décor
+
+[Wall Art Image] Wall Art
+
+[Table Décor Image] Table Décor
+
+[Lighting Image] Lamps
+
+The category carousel should show multiple cards simultaneously.
+
+Allow users to swipe horizontally on mobile.
+
+On desktop, show more category cards with suitable spacing.
+
+Clicking any category must open that category's separate page.
+
+SECTION 04 — MAIN PROMOTIONAL HERO POSTER SLIDER
+
+This is one of the most important components.
+
+Reference Image 01 shows a large promotional poster carousel directly below the category cards.
+
+Recreate this section.
+
+Create a premium horizontal image slider containing at least 4–5 promotional banners.
+
+The banners must be replaceable through a centralized data/configuration file.
+
+Suggested banner concepts:
+
+Banner 01:
+
+"Elevate Your Living Space"
+
+Visual: Beautifully styled modern living room with elegant home décor.
+
+Banner 02:
+
+"Timeless Wooden Collection"
+
+Visual: Premium wooden shelves, wooden decorations and natural wood accents.
+
+Banner 03:
+
+"Mirrors That Make a Statement"
+
+Visual: Premium decorative mirrors in a beautiful interior.
+
+Banner 04:
+
+"Small Details. Beautiful Spaces."
+
+Visual: Elegant tabletop accessories, vases and decorative objects.
+
+Banner 05:
+
+"Discover Our Signature Collection"
+
+Visual: A beautiful collection of home accessories.
+
+Slider Functionality
+
+The slider must have:
+
+- Automatic slide rotation.
+- Smooth transitions.
+- Previous and next controls.
+- Pagination dots.
+- Manual slide selection.
+- Touch/swipe support on mobile.
+- Clickable banners.
+- Individual banner destinations.
+- Responsive image cropping.
+
+Use approximately 4–6 seconds between automatic transitions.
+
+The image should be the dominant element.
+
+Use a consistent aspect ratio.
+
+Do not place large amounts of text over the photographs.
+
+Each banner should look like a real professional home décor promotional campaign.
+
+SECTION 05 — SERVICE BENEFITS / TRUST BADGES
+
+Recreate the small benefit cards shown beneath the main promotional slider in Reference Image 01.
+
+Create four compact cards.
+
+1. Cash On Delivery
+2. Easy Returns
+3. Nationwide Delivery
+4. Best Price Guarantee
+
+Each card should have:
+
+- A suitable small icon or illustration.
+- A short service title.
+- White or warm cream background.
+- Rounded corners.
+- A subtle shadow or border.
+
+Make this section horizontally responsive.
+
+Do not display unverified delivery-time promises.
+
+SECTION 06 — WIDE PROMOTIONAL CAMPAIGN BANNER
+
+Reference Image 01 contains a second large promotional campaign banner.
+
+Create an attractive full-width horizontal campaign banner.
+
+Suggested campaign:
+
+The Art of Beautiful Living
+
+Supporting text:
+
+"Discover beautiful pieces that transform ordinary spaces."
+
+CTA:
+
+"Shop Now"
+
+Visual: A premium home interior with carefully arranged décor products.
+
+The campaign banner must be image-replaceable.
+
+Make the entire campaign banner clickable.
+
+SECTION 07 — EDITORIAL COLLECTION BANNERS
+
+Recreate the two large side-by-side promotional collection cards seen in Reference Image 01.
+
+Create:
+
+Card 01:
+
+Living Room Collection
+
+Visual: An elegant living room featuring tasteful home accessories, decorative mirrors and beautiful accents.
+
+CTA: Explore Living Room
+
+Card 02:
+
+Timeless Wooden Décor
+
+Visual: Carefully curated wooden decorative products and warm natural textures.
+
+CTA: Explore Wooden Collection
+
+On mobile, these cards can be displayed side-by-side in a horizontally scrollable layout or stacked when required for readability.
+
+On desktop, display them in a balanced two-column layout.
+
+SECTION 08 — TRENDING / BESTSELLER PRODUCTS
+
+Create a section:
+
+Best Sellers
+
+Show attractive product cards using the exact product card design system described later.
+
+Include:
+
+- Product image.
+- Product name.
+- Current price.
+- Previous price.
+- Discount badge.
+- Wishlist button.
+- Product navigation.
+
+Display around 4–8 products in a responsive grid or carousel.
+
+SECTION 09 — NEW ARRIVALS
+
+Create:
+
+New Arrivals
+
+Show newly introduced décor items.
+
+Use the same premium product card component.
+
+SECTION 10 — MORE COLLECTIONS
+
+Add another visually attractive editorial banner section.
+
+Suggested collection titles:
+
+- Minimalist Home Collection.
+- Modern Wall Décor.
+- Natural Wood Essentials.
+- Elegant Tabletop Collection.
+
+These collection banners must be independent, clickable and editable through the central content data.
+
+SECTION 11 — FOOTER
+
+Create a professional full-width footer.
+
+Include:
+
+Brand logo.
+
+Short description:
+
+"Zaras Enterprise brings thoughtfully selected décor pieces to make every home more beautiful."
+
+Useful Links:
+
+- Home.
+- Shop All.
+- Categories.
+- About Us.
+- Contact Us.
+- Return & Exchange Policy.
+- Privacy Policy.
+- Terms & Conditions.
+
+Customer Support:
+
+- Contact Number.
+- WhatsApp.
+- Email.
+- Delivery Information.
+
+Social Links:
+
+- Facebook.
+- Instagram.
+- Other configured social accounts.
+
+Copyright:
+
+"© 2026 Zaras Enterprise. All Rights Reserved."
+
+Do not invent an actual phone number, email or social media URL. Use clearly editable placeholders.
+
+---
+
+6. PRODUCT CATEGORY AND STARTER CATALOGUE
+
+Create a beautiful initial category structure for a home décor brand.
+
+These categories must be data-driven so additional categories can be added later without rebuilding the page structure.
+
+Category 01 — Decorative Mirrors
+
+Suggested products:
+
+- Modern Arch Wall Mirror.
+- Round Decorative Mirror.
+- Minimalist Wall Mirror.
+- Wooden Frame Mirror.
+- Premium Statement Mirror.
+
+Category 02 — Wooden Décor
+
+Suggested products:
+
+- Wooden Floating Wall Shelf.
+- Handmade Wooden Wall Décor.
+- Wooden Decorative Showpiece.
+- Wooden Accent Shelf.
+- Minimalist Wooden Organizer.
+
+Category 03 — Wall Art & Frames
+
+Suggested products:
+
+- Minimalist Wall Art.
+- Premium Canvas Wall Art.
+- Decorative Photo Frame Set.
+- Abstract Wall Art.
+- Botanical Artwork.
+
+Category 04 — Table Décor
+
+Suggested products:
+
+- Decorative Table Showpiece.
+- Ceramic Decorative Sculpture.
+- Wooden Table Accent.
+- Premium Decorative Tray.
+- Minimalist Table Centerpiece.
+
+Category 05 — Lamps & Lighting
+
+Suggested products:
+
+- Modern Table Lamp.
+- Decorative Bedside Lamp.
+- Minimalist Ambient Light.
+- Decorative Hanging Light.
+- Premium Accent Lighting.
+
+Category 06 — Vases & Planters
+
+Suggested products:
+
+- Ceramic Decorative Vase.
+- Premium Table Vase.
+- Minimalist Flower Vase.
+- Modern Decorative Planter.
+- Artistic Ceramic Pot.
+
+Category 07 — Decorative Trays & Organizers
+
+Suggested products:
+
+- Wooden Decorative Tray.
+- Vanity Organizer.
+- Jewelry Storage Organizer.
+- Minimalist Table Organizer.
+- Premium Decorative Storage Box.
+
+Category 08 — Decorative Clocks
+
+Suggested products:
+
+- Modern Wall Clock.
+- Minimalist Wooden Clock.
+- Decorative Table Clock.
+- Contemporary Wall Clock.
+
+Populate the initial website with approximately 24–32 believable sample products distributed across the categories.
+
+Use appropriate, high-quality home décor product photographs.
+
+Do not use fashion, clothing, models, watches or irrelevant product photography.
+
+All product names, descriptions, images, prices, stock information, categories, ratings and discounts should be stored in organized data structures.
+
+Use Bangladeshi Taka (৳) for all prices.
+
+Sample prices should be realistic demo values and easy to edit.
+
+---
+
+7. PRODUCT LISTING PAGE — FOLLOW REFERENCE IMAGE 02
+
+Every category must have its own product listing page.
+
+Example:
+
+"/category/mirrors"
+
+"/category/wooden-decor"
+
+"/category/wall-art"
+
+Each page should follow the reference image's product grid structure.
+
+TOP HEADER
+
+Use the same branded logo and search header.
+
+CATEGORY NAVIGATION
+
+Under the header, display a horizontal category selector.
+
+Example:
+
+For You | Mirrors | Wooden Décor | Wall Art | Table Décor | Lighting | Vases
+
+The selected category must have an orange active-state background or indicator.
+
+Allow horizontal scrolling.
+
+CATEGORY INTRODUCTION
+
+Display:
+
+- Category name.
+- Short description.
+- Relevant category image or banner.
+- Total product count.
+
+Example:
+
+Decorative Mirrors
+
+"Discover beautiful mirrors designed to bring light, depth and character into your home."
+
+FILTER AND SORT CONTROLS
+
+Create working filter and sorting interfaces.
+
+Filters:
+
+- Price range.
+- Category.
+- Material.
+- Color.
+- Availability.
+- Product type.
+
+Sorting:
+
+- Recommended.
+- Newest First.
+- Price: Low to High.
+- Price: High to Low.
+- Best Selling.
+- Highest Rated.
+
+On mobile, filters should open in a bottom drawer or side panel.
+
+On desktop, filters may appear in a sidebar.
+
+PRODUCT GRID
+
+This is the main part of the page.
+
+On mobile, use a two-column grid similar to Reference Image 02.
+
+On tablets, use two or three columns depending on available width.
+
+On desktop, use three or four columns.
+
+Every product card must contain:
+
+1. Large product image.
+2. Wishlist heart icon.
+3. Product name.
+4. Current selling price.
+5. Previous price with strikethrough.
+6. Discount percentage.
+7. Optional New or Bestseller label.
+
+Example:
+
+[Product Image]
+
+Modern Wooden Decorative Mirror
+
+৳2,450   /৳3,200/   23% OFF
+
+Heart icon on the product image.
+
+Use attractive white or warm cream product cards.
+
+Maintain consistent image dimensions and product card spacing.
+
+The product images should have clean compositions and professional presentation.
+
+The image itself should be the focus.
+
+Clicking anywhere on the product card should navigate to the relevant individual product details page.
+
+Wishlist clicks should toggle the product's wishlist state without accidentally opening the product.
+
+Add pagination or a functional Load More option.
+
+Do not use decorative, non-functional buttons.
+
+---
+
+8. INDIVIDUAL PRODUCT DETAILS PAGE — FOLLOW REFERENCE IMAGE 03
+
+This is the most important inner page.
+
+Each product must have its own complete and independent details page.
+
+Example:
+
+"/product/modern-wooden-decorative-mirror"
+
+The layout should follow Reference Image 03.
+
+SECTION 01 — PRODUCT IMAGE GALLERY
+
+At the top, display a large product photograph.
+
+The photograph must occupy a significant portion of the mobile screen.
+
+Include:
+
+- Main product image.
+- Multiple additional images.
+- Image pagination dots.
+- Swipe gesture support.
+- Image switching.
+- Wishlist heart button.
+- Rating badge.
+- View Similar button.
+
+Each product should ideally have 3–5 images.
+
+Images should show different views, details, angles, materials and real interior placements where available.
+
+Image Interaction
+
+Clicking or tapping a gallery image should allow users to see the image more clearly.
+
+The gallery must support navigation between all available product images.
+
+The View Similar action should navigate or scroll to the relevant recommendation section.
+
+SECTION 02 — PRODUCT TITLE AND INFORMATION
+
+Below the main gallery, show:
+
+Product Name.
+
+Example:
+
+"Premium Modern Wooden Frame Decorative Wall Mirror"
+
+Product metadata:
+
+- Customer rating.
+- Total reviews.
+- Units sold.
+- Available stock.
+- Share button.
+
+Display information in a neat, horizontally arranged layout similar to the reference.
+
+Use realistic, clearly identifiable demo information.
+
+SECTION 03 — PRICE AND DISCOUNT
+
+Display the current price prominently.
+
+Example:
+
+৳2,450
+
+Previous price:
+
+৳3,200
+
+Discount:
+
+23% OFF
+
+Use the primary brand orange for the current price.
+
+The previous price must be smaller and struck through.
+
+The discount must be visually prominent but not excessively large.
+
+SECTION 04 — PRODUCT VARIANTS
+
+Where applicable, allow customers to select:
+
+- Color.
+- Material.
+- Size.
+- Finish.
+- Other product-specific variants.
+
+For example:
+
+Wood Finish:
+
+[Light Oak] [Dark Walnut] [Natural Wood]
+
+Mirror Shape:
+
+[Round] [Arch] [Rectangular]
+
+Selected options should have clear visual states.
+
+Only display options relevant to the product.
+
+SECTION 05 — QUANTITY SELECTOR
+
+Create a quantity selector matching Reference Image 03.
+
+Controls:
+
+Minus | Quantity | Plus
+
+The minimum quantity must be 1.
+
+Users must not be able to exceed the available stock.
+
+Calculate the total product amount correctly.
+
+SECTION 06 — PRODUCT PURCHASE ACTIONS
+
+On desktop, display clear purchase buttons below the product information.
+
+On mobile, create a fixed bottom purchase bar similar to Reference Image 03 and Reference Image 04.
+
+Include four functional actions:
+
+- Cart.
+- Chat.
+- Buy Now.
+- Add to Cart.
+
+The Add to Cart button should use the primary orange color.
+
+Buy Now should proceed directly to checkout with the selected product.
+
+Add to Cart should add the selected product to the cart and display a visible confirmation.
+
+Chat should open an editable WhatsApp or customer-support link.
+
+Do not invent a real WhatsApp number.
+
+On product details pages, hide the general mobile bottom navigation if it conflicts with this fixed purchase bar.
+
+SECTION 07 — DELIVERY, RETURN AND PAYMENT INFORMATION
+
+Below the purchase controls, show the product policies in a compact, readable list.
+
+Follow the reference image's presentation style.
+
+Include:
+
+Return: 3 Days (editable sample policy).
+
+Exchange: 3 Days (editable sample policy).
+
+Delivery: Nationwide Delivery.
+
+Payment: Cash on Delivery Available.
+
+Use suitable line icons.
+
+Do not represent sample policy values as verified real business guarantees.
+
+All policy information should be centrally editable.
+
+SECTION 08 — BRAND / SHOP INFORMATION CARD
+
+Create a separate shop card with:
+
+- Zaras Enterprise logo.
+- Shop label.
+- Brand name.
+- Optional Visit Store link.
+
+Design it with a rounded border and subtle background similar to the shop card in Reference Image 04.
+
+SECTION 09 — PRODUCT DESCRIPTION
+
+Create a prominent rounded product description card.
+
+Heading:
+
+Product Description
+
+Write an attractive, realistic product description.
+
+Example:
+
+"Bring warmth and character to your interior with this beautifully designed decorative mirror. Its carefully selected finish and elegant form make it an excellent addition to bedrooms, living rooms, hallways and contemporary spaces."
+
+Descriptions should vary by product.
+
+Use:
+
+- Short introductory paragraph.
+- Detailed product features.
+- Material information.
+- Design details.
+- Usage suggestions.
+- Care instructions.
+
+Add a See More / See Less control.
+
+Initially show a limited amount of description.
+
+Clicking See More should expand the complete description.
+
+Follow the visual structure of Reference Image 04.
+
+SECTION 10 — PRODUCT SPECIFICATIONS
+
+Display a clean specification table or structured list.
+
+Depending on the product, include:
+
+- Material.
+- Dimensions.
+- Weight.
+- Color.
+- Finish.
+- Shape.
+- Style.
+- Package contents.
+- Care instructions.
+
+Do not display irrelevant specification fields.
+
+SECTION 11 — RATING AND REVIEWS SUMMARY
+
+Recreate the rating presentation in Reference Image 04.
+
+Include:
+
+- Overall average rating.
+- Large star icon.
+- Total review count.
+- Five-star distribution.
+- Four-star distribution.
+- Three-star distribution.
+- Two-star distribution.
+- One-star distribution.
+
+Example:
+
+Rating & Reviews
+
+4.8 ★
+
+By Verified Buyers
+
+5 ★ — 18 reviews
+
+4 ★ — 6 reviews
+
+3 ★ — 1 review
+
+2 ★ — 0 reviews
+
+1 ★ — 0 reviews
+
+Use attractive horizontal rating bars.
+
+Keep the design clean and readable.
+
+SECTION 12 — CUSTOMER REVIEWS
+
+Display individual review cards.
+
+Each review should contain:
+
+- Customer display name.
+- Star rating.
+- Review date.
+- Review title, if available.
+- Review text.
+- Optional customer product photograph.
+
+Use clearly identified sample review content.
+
+A review submission form may be provided as a frontend demonstration.
+
+Do not claim that a review was published or verified by a real backend.
+
+---
+
+9. SIMILAR AND RECOMMENDED PRODUCTS — FOLLOW REFERENCE IMAGE 05
+
+At the end of the product details page, recreate the recommendation section.
+
+Heading:
+
+Similar & Recommended For You
+
+Display relevant products based on the current product's category and related product tags.
+
+Example:
+
+If the customer views a decorative mirror, recommend:
+
+- Other decorative mirrors.
+- Wooden frame mirrors.
+- Related wall décor.
+- Similar interior accessories.
+
+Use the same two-column mobile product grid from Reference Image 02 and Reference Image 05.
+
+Every recommendation card must include:
+
+- Product image.
+- Product title.
+- Current price.
+- Previous price.
+- Discount.
+- Wishlist icon.
+
+Each card must navigate to its own separate product details page.
+
+The recommendation section must never consist of static, unclickable images.
+
+---
+
+10. SHOPPING CART PAGE
+
+Create a separate page:
+
+"/cart"
+
+The cart should be a complete frontend shopping experience.
+
+Include:
+
+- Cart heading.
+- Product thumbnail.
+- Product name.
+- Selected variant.
+- Product price.
+- Quantity selector.
+- Remove action.
+- Individual subtotal.
+- Continue Shopping action.
+- Order summary.
+
+Order summary should show:
+
+- Subtotal.
+- Discount.
+- Delivery charge.
+- Total amount.
+
+Include a coupon-code field.
+
+Provide a demo coupon such as "SAVE10", with a clear demonstration discount calculation.
+
+Allow users to update quantities and remove products.
+
+The cart must automatically recalculate the total.
+
+Include a prominent:
+
+Proceed to Checkout
+
+button.
+
+If the cart is empty, display an attractive empty-cart illustration and a Shop Now button.
+
+Persist cart data using localStorage so that the cart remains available while navigating between website pages or refreshing the browser.
+
+---
+
+11. CHECKOUT PAGE
+
+Create a separate checkout page:
+
+"/checkout"
+
+This must be a genuine interactive frontend checkout interface.
+
+Use a clean, professional, mobile-friendly layout.
+
+SECTION 01 — CUSTOMER INFORMATION
+
+Fields:
+
+- Full Name.
+- Mobile Number.
+- Alternative Mobile Number (optional).
+- Email (optional).
+
+SECTION 02 — DELIVERY ADDRESS
+
+Fields:
+
+- Division.
+- District.
+- Upazila / Thana.
+- Full Address.
+- Additional Delivery Instructions (optional).
+
+Use appropriate dropdowns or inputs.
+
+For the Bangladesh experience, use Bangladeshi address terminology.
+
+Provide sensible validation for required fields.
+
+SECTION 03 — PAYMENT METHOD
+
+Display:
+
+Cash on Delivery (COD)
+
+Allow customers to select COD.
+
+An online payment option may be shown as a clearly unavailable or demonstration-only option if no payment integration exists.
+
+Do not pretend that an actual payment gateway is connected.
+
+SECTION 04 — ORDER SUMMARY
+
+Show:
+
+- Product images.
+- Product names.
+- Selected variants.
+- Quantities.
+- Individual prices.
+- Subtotal.
+- Delivery charge.
+- Applied discount.
+- Final total.
+
+SECTION 05 — PLACE ORDER
+
+Create a prominent button:
+
+Place Order
+
+Validate all required information.
+
+When clicked, create a frontend demo order.
+
+Generate a unique demonstration order number.
+
+Save the demonstration order information in localStorage.
+
+Navigate to:
+
+"/order-success/:id"
+
+SECTION 06 — ORDER SUCCESS PAGE
+
+Show:
+
+- Success icon.
+- "Your Order Has Been Placed!"
+- Order number.
+- Customer details.
+- Purchased products.
+- Total amount.
+- Payment method.
+- Delivery address.
+- Continue Shopping button.
+
+Important: This is a frontend demonstration. Do not claim that an order has actually been transmitted to a business or database.
+
+---
+
+12. SEARCH EXPERIENCE
+
+Create a functioning website-wide search.
+
+Users should be able to search from the top header.
+
+Search should match:
+
+- Product name.
+- Product category.
+- Product description.
+- Product tags.
+
+Display matching products in a dedicated search results page.
+
+Show:
+
+- Search query.
+- Matching result count.
+- Product cards.
+- Relevant filters.
+- Empty state when no products are found.
+
+Search must work across all product categories.
+
+---
+
+13. WISHLIST EXPERIENCE
+
+Make every product heart icon functional.
+
+Clicking the heart should:
+
+- Add the product to the wishlist.
+- Change the heart's visual state.
+- Allow removing the product.
+- Preserve wishlist data in localStorage.
+
+Create a separate:
+
+"/wishlist"
+
+page.
+
+Display all saved products using the standard product card design.
+
+Show an attractive empty wishlist state when no products are saved.
+
+---
+
+14. MOBILE BOTTOM NAVIGATION
+
+Reference Image 01 and Reference Image 02 feature a fixed bottom navigation bar.
+
+Recreate this for ZARAS ENTERPRISE.
+
+On mobile, display a clean, rounded, floating or fixed bottom navigation with five items:
+
+1. Home.
+2. Categories.
+3. Cart.
+4. Live Chat.
+5. Account.
+
+Each item should have:
+
+- Suitable icon.
+- Small text label.
+- Active state.
+
+Use Zaras Orange for the active item.
+
+The cart should display a dynamic item-count badge.
+
+All navigation items must work.
+
+Ensure the bar does not cover important page content.
+
+On the product details page, use the dedicated fixed purchase bar instead when appropriate.
+
+---
+
+15. DESKTOP RESPONSIVE DESIGN
+
+Although the reference screenshots are mobile-oriented, do not build a mobile-only website.
+
+Create a fully responsive application.
+
+Mobile
+
+Primary priority.
+
+Optimize for:
+
+- 320px.
+- 360px.
+- 375px.
+- 390px.
+- 430px.
+
+Follow the reference application's compact shopping experience.
+
+Tablet
+
+Optimize for:
+
+- 768px.
+- 1024px.
+
+Use suitable category grids and product columns.
+
+Desktop
+
+Optimize for:
+
+- 1280px.
+- 1440px.
+
+Use:
+
+- Spacious content containers.
+- Professional navigation.
+- Balanced search header.
+- More product columns.
+- Improved product galleries.
+- Sidebar filters where appropriate.
+- Two-column product details layouts.
+- Proper editorial banner arrangements.
+
+Do not simply stretch the mobile design across a desktop screen.
+
+Preserve the same brand design system while adapting the layout intelligently.
+
+---
+
+16. UI/UX DESIGN REQUIREMENTS
+
+The following design principles must be maintained across every page.
+
+Product Images
+
+Product photographs must be high quality, relevant and visually consistent.
+
+Use realistic home décor product photography.
+
+Prioritize warm interior settings, natural lighting, premium textures, wood, ceramic, metal, glass, fabric and tasteful styling.
+
+Avoid irrelevant stock imagery.
+
+Avoid generic artificial-looking 3D renders.
+
+Do not use fashion models or fashion product photographs anywhere.
+
+Image Treatment
+
+- Rounded corners.
+- Consistent image proportions.
+- Object-fit cover where appropriate.
+- Clean image backgrounds.
+- Smooth hover states.
+- No distorted products.
+
+Components
+
+Create reusable components for:
+
+- Brand Header.
+- Search Bar.
+- Category Carousel.
+- Promotional Slider.
+- Service Benefit Cards.
+- Campaign Banners.
+- Editorial Collection Cards.
+- Product Cards.
+- Product Grid.
+- Wishlist Button.
+- Rating Display.
+- Price Display.
+- Quantity Selector.
+- Product Gallery.
+- Product Description.
+- Review Cards.
+- Recommendation Section.
+- Footer.
+- Mobile Bottom Navigation.
+- Cart Summary.
+- Checkout Form.
+
+Do not create separate inconsistent versions of the same component for every page.
+
+Maintain a unified design system.
+
+Animations
+
+Use subtle, professional transitions.
+
+Examples:
+
+- Smooth carousel movement.
+- Button hover transitions.
+- Wishlist heart animation.
+- Product card hover effects.
+- Cart confirmation feedback.
+- Accordion expansion.
+- Smooth page transitions where appropriate.
+
+Avoid excessive motion.
+
+Prioritize performance and usability.
+
+---
+
+17. FRONTEND FUNCTIONALITY REQUIREMENTS
+
+This project is strictly frontend-only.
+
+Do not create or require:
+
+- A backend server.
+- A database.
+- Firebase.
+- Supabase.
+- API integrations.
+- Real payment gateway integration.
+- Real order processing.
+- Real customer authentication.
+
+Instead, implement all customer-facing interactions using frontend state and localStorage where appropriate.
+
+The following functions must actually work:
+
+1. Homepage navigation.
+2. Horizontal category scrolling.
+3. Promotional banner carousel.
+4. Automatic and manual banner switching.
+5. Category page navigation.
+6. Product card navigation.
+7. Individual product details pages.
+8. Product image gallery.
+9. Wishlist toggle.
+10. Quantity increment/decrement.
+11. Add to Cart.
+12. Buy Now.
+13. Cart quantity updates.
+14. Remove from Cart.
+15. Dynamic subtotal calculation.
+16. Dynamic total calculation.
+17. Demo coupon functionality.
+18. Search.
+19. Product filtering.
+20. Product sorting.
+21. Expandable product descriptions.
+22. Similar product navigation.
+23. Checkout field validation.
+24. COD selection.
+25. Demo order placement.
+26. Order success page.
+27. Mobile bottom navigation.
+28. Responsive layout.
+
+Never leave essential buttons as decorative elements.
+
+If a feature cannot connect to a real external service because this project has no backend, implement an honest frontend demonstration.
+
+---
+
+18. DATA STRUCTURE AND FUTURE EDITABILITY
+
+Even though this is a frontend-only project, organize the application so that it can be upgraded later.
+
+Keep all initial store content centralized in an organized data structure.
+
+Suggested file:
+
+"src/data/storeData.ts"
+
+Or separate JSON files:
+
+- "categories.json"
+- "products.json"
+- "banners.json"
+- "collections.json"
+- "storeSettings.json"
+- "policies.json"
+
+The data structure should support:
+
+Category Data
+
+- Category ID.
+- Name.
+- Slug.
+- Image.
+- Description.
+- Active status.
+- Display order.
+
+Product Data
+
+- Product ID.
+- Product name.
+- Slug.
+- Category ID.
+- Main image.
+- Additional images.
+- Selling price.
+- Original price.
+- Discount.
+- Description.
+- Specifications.
+- Variants.
+- Stock.
+- Sold count.
+- Rating.
+- Review count.
+- Tags.
+- Related product IDs.
+- Active status.
+
+Banner Data
+
+- Banner ID.
+- Desktop image.
+- Mobile image.
+- Headline.
+- Description.
+- CTA text.
+- Destination URL.
+- Display order.
+- Active status.
+
+Collection Data
+
+- Collection name.
+- Slug.
+- Image.
+- Description.
+- Related product IDs.
+
+The goal is to make it easy to update products, replace images, introduce new categories and change banners in future development.
+
+Do not hardcode the same product information in multiple components.
+
+Important: Centralized data and localStorage do not constitute a shared online content-management system. Future backend or admin integration should be possible without rebuilding the frontend.
+
+---
+
+19. TECHNICAL CODE QUALITY
+
+Use a clean, scalable frontend architecture.
+
+Recommended:
+
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- React Router.
+- Lucide React icons.
+
+Use Context API or an appropriate lightweight state-management solution for:
+
+- Cart.
+- Wishlist.
+- Product selection.
+- Search.
+- Checkout demonstration state.
+
+Persist cart and wishlist using localStorage.
+
+Use reusable and well-organized components.
+
+Avoid a single enormous source file.
+
+Use semantic HTML and accessible form controls.
+
+Add appropriate loading placeholders and image fallbacks.
+
+Avoid broken image paths.
+
+All navigation routes must work when opened directly or refreshed.
+
+Handle invalid product and category slugs with a proper not-found page.
+
+The application must be easy to maintain and extend.
+
+---
+
+20. FINAL QUALITY CONTROL AND ACCEPTANCE CRITERIA
+
+Before considering the project complete, test the following.
+
+VISUAL REQUIREMENTS
+
+- The homepage follows Reference Image 01's overall structure.
+- The product listing pages follow Reference Image 02.
+- The upper product details section follows Reference Image 03.
+- The lower product details section follows Reference Image 04.
+- The recommendation section follows Reference Image 05.
+- The entire website uses ZARAS ENTERPRISE branding.
+- Orange, cream, beige and warm neutral colors remain consistent.
+- The website contains home décor photography only.
+- The website looks like one coherent professional e-commerce brand.
+
+FUNCTIONAL REQUIREMENTS
+
+- Every major page has a separate route.
+- All eight category pages work.
+- Every product opens its own details page.
+- The product gallery works.
+- Search works.
+- Category filtering works.
+- Sorting works.
+- Wishlist works.
+- Cart works.
+- Quantity controls work.
+- Price calculations work.
+- Checkout validation works.
+- COD selection works.
+- Demo order confirmation works.
+- Recommended products are clickable.
+- The banner carousel works.
+- Mobile navigation works.
+
+RESPONSIVE REQUIREMENTS
+
+Test the complete experience at:
+
+320px, 360px, 375px, 390px, 430px, 768px, 1024px, 1280px and 1440px.
+
+Check:
+
+- No horizontal overflow.
+- No broken layouts.
+- No buttons hidden behind fixed navigation.
+- No overlapping product information.
+- No unreadable text.
+- No broken images.
+- No inaccessible navigation controls.
+
+---
+
+21. THE MOST IMPORTANT FINAL INSTRUCTION
+
+I do not want a basic home décor landing page.
+
+I do not want a generic online store template.
+
+I do not want a single-page website with product popups.
+
+I want a complete, high-quality, multi-page shopping platform inspired by the exact reference structure I supplied.
+
+Treat the first five uploaded images as the primary reference for the website's structure and customer shopping experience.
+
+Treat the sixth uploaded image as the primary reference for the ZARAS ENTERPRISE brand identity and visual color system.
+
+The only major transformation should be:
+
+Fashion E-Commerce → Premium Home Décor E-Commerce.
+
+Keep the same type of shopping flow, section hierarchy, visual density, product-grid experience, product-detail structure, recommendation layout and mobile navigation approach.
+
+Adapt all product categories, promotional campaigns, photographs, brand wording and visual styling to home décor.
+
+Do not omit sections simply to make development easier.
+
+Do not merge independent pages into one page.
+
+Do not provide non-functional visual mockups in place of interactive components.
+
+Do not stop after building the homepage.
+
+Complete the homepage, all category pages, product listing pages, individual product details pages, recommendation sections, wishlist, cart, checkout and order confirmation experience.
+
+Make the website look polished, premium, realistic, cohesive and production-quality.
+
+The final result should feel like a real, fully designed ZARAS ENTERPRISE online shopping platform that customers can browse, explore, compare, add products to their cart and complete a frontend checkout experience on both mobile and desktop.
+
+Now build the complete application, implement every required route and interaction, and deliver the fully working frontend with organized source code.

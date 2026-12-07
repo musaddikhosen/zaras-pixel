@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --color-zaras-orange: #FD5D02;
+  --color-zaras-deep: #E94D00;
+  --color-zaras-cream: #FFF7EF;
+  --color-zaras-beige: #F5E5D5;
+  --color-zaras-peach: #FCEBDD;
+  --color-zaras-ink: #30261F;
+  --color-zaras-muted: #786B60;
+  --color-zaras-border: #EEDBCD;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #FFF7EF;
+    color: #30261F;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
